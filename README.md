@@ -25,8 +25,6 @@ The Multi-Modal Medical Chatbot integrates multiple AI models to support differe
 
 - Python
 - Gradio
-- PyTorch
-- Transformers
 - LLaVA
 - Whisper
 - gTTS
